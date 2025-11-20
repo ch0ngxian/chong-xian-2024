@@ -22,7 +22,7 @@ const nextConfig = {
       },
       {
         protocol: "https",
-        hostname: "www.jsoner.app",
+        hostname: "jsoner.chongxian.dev",
         port: "",
         pathname: "/**",
       },

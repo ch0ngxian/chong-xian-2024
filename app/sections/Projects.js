@@ -18,8 +18,8 @@ export default function Projects() {
       title: "JSONer | A minimalist JSON beautifier",
       description: "JSONer helps to format the input JSON and beautify it to display in a more readable way.",
       imageUrl: "/images/projects/jsoner-preview.png",
-      url: "https://www.jsoner.app/",
-      iconUrl: "https://www.jsoner.app/favicon.ico",
+      url: "https://jsoner.chongxian.dev/",
+      iconUrl: "https://jsoner.chongxian.dev/favicon.ico",
       type: "link",
     },
     {
